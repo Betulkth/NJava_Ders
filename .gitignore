@@ -1,0 +1,9 @@
+/bin/
+/target/
+test-output/
+allure-results/
+.classpath
+.project
+.settings/
+*.log
+

@@ -1,0 +1,47 @@
+package com.neotech.lesson13;
+
+public class RetrieveingValuesUsingForEachLoopp {
+
+	public static void main(String[] args) {
+		
+		String [] [] animals = {
+				
+				{"cat", "dog", "bird"},
+				{"tiger", "lion", "bear"},
+				{"salmon", "shrimp", "seabass"}
+				
+		};
+		
+		
+		for (int row = 0; row < animals.length; row++) {
+			
+			for(int col = 0; col < animals[row].length; col++) {
+				
+				System.out.print(animals[row][col] + " ");
+			}
+			
+			System.out.println();
+			
+		}
+		
+		// using for each-advanced=enhanced loop
+		
+		for(String[] row : animals) {
+			
+			for(String col : row) {
+				System.out.print(col + " ");
+				
+			}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+
+	}
+
+}
